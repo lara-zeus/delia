@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-delia.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-delia.webp?v=1" /></a>
 </p>
 
 <h4 align="center">Lara-zeus Delia is a bookmark manager for your filament resources.</h4>
