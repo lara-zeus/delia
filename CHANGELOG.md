@@ -2,6 +2,14 @@
 
 All notable changes to `Delia` will be documented in this file
 
+## 3.1.1 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/delia/pull/29
+
+**Full Changelog**: https://github.com/lara-zeus/delia/compare/3.1.0...3.1.1
+
 ## 3.0.0 - 2026-04-16
 
 support filament 5
