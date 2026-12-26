@@ -2,11 +2,22 @@
 
 All notable changes to `Delia` will be documented in this file
 
+## 3.1.2 - 2026-12-26
+
+### What's Changed
+
+* chore: switch dependabot-auto-merge to pull_request trigger by @atmonshi in https://github.com/lara-zeus/delia/pull/33
+* Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 by @dependabot\[bot\] in https://github.com/lara-zeus/delia/pull/32
+* Bump stefanzweifel/changelog-updater-action from 1.13.3 to 1.13.4 by @dependabot\[bot\] in https://github.com/lara-zeus/delia/pull/31
+* feat: add Arabic (ar) and Indonesian (id) locale files by @atmonshi in https://github.com/lara-zeus/delia/pull/34
+
+**Full Changelog**: https://github.com/lara-zeus/delia/compare/3.1.1...3.1.2
+
 ## 3.1.1 - 2026-12-09
 
 ### What's Changed
 
-* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/delia/pull/29
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot\[bot\] in https://github.com/lara-zeus/delia/pull/29
 
 **Full Changelog**: https://github.com/lara-zeus/delia/compare/3.1.0...3.1.1
 
