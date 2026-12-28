@@ -86,6 +86,11 @@ class BookmarkResource extends Resource
         return DeliaPlugin::get()->getNavigationGroupLabel();
     }
 
+    public static function getNavigationSort(): ?int
+    {
+        return DeliaPlugin::get()->getNavigationSort(static::class, null);
+    }
+
     public static function getModel(): string
     {
         return DeliaPlugin::getModel('Bookmark');

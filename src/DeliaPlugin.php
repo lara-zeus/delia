@@ -10,6 +10,7 @@ use LaraZeus\Delia\Filament\Resources\BookmarkResource;
 use LaraZeus\FilamentPluginTools\Concerns\CanHideResources;
 use LaraZeus\FilamentPluginTools\Concerns\HasModels;
 use LaraZeus\FilamentPluginTools\Concerns\HasNavigationGroupLabel;
+use LaraZeus\FilamentPluginTools\Concerns\HasNavigationSort;
 use LaraZeus\FilamentPluginTools\FilamentPluginTools;
 use UnitEnum;
 
@@ -19,6 +20,7 @@ final class DeliaPlugin extends FilamentPluginTools implements Plugin
     use EvaluatesClosures;
     use HasModels;
     use HasNavigationGroupLabel;
+    use HasNavigationSort;
 
     protected string $pluginId = 'zeus-delia';
 
