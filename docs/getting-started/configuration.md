@@ -16,9 +16,28 @@ DeliaPlugin::make()
         'Bookmark' => \LaraZeus\Delia\Models\Bookmark::class,
     ])
     ->navigationGroupLabel('Delia')
+    ->navigationSort(null)
     ->hideResources([
         BookmarkResource::class,
     ])
+```
+
+### Navigation Sort
+
+Customize the navigation sort order using an integer, a per-resource class map, or a closure:
+
+```php
+DeliaPlugin::make()
+    // Single sort value
+    ->navigationSort(5)
+
+    // Per-resource map
+    ->navigationSort([
+        BookmarkResource::class => 10,
+    ])
+
+    // Dynamic closure
+    ->navigationSort(fn (string $resource): int => $resource === BookmarkResource::class ? 7 : 99)
 ```
 
 ## Configuration File
