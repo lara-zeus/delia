@@ -2,6 +2,14 @@
 
 All notable changes to `Delia` will be documented in this file
 
+## 3.1.4 - 2026-12-28
+
+### What's Changed
+
+* feat: add navigation sort support via HasNavigationSort by @atmonshi in https://github.com/lara-zeus/delia/pull/35
+
+**Full Changelog**: https://github.com/lara-zeus/delia/compare/3.1.2...3.1.4
+
 ## 3.1.3 - 2026-12-26
 
 ### What's Changed
