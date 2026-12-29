@@ -2094,8 +2094,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-28T19:48:18+00:00",
-            "published-time": "2026-12-28T19:48:46+00:00"
+            "time": "2026-12-28T19:48:18+00:00"
         },
         {
             "name": "laravel/framework",
@@ -11171,27 +11170,27 @@
         },
         {
             "name": "phpstan/extension-installer",
-            "version": "1.4.3",
+            "version": "1.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/extension-installer.git",
-                "reference": "85e90b3942d06b2326fba0403ec24fe912372936"
+                "reference": "1aec9086aac13599d04b541e0c2d807dfdc480d6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/extension-installer/zipball/85e90b3942d06b2326fba0403ec24fe912372936",
-                "reference": "85e90b3942d06b2326fba0403ec24fe912372936",
+                "url": "https://api.github.com/repos/phpstan/extension-installer/zipball/1aec9086aac13599d04b541e0c2d807dfdc480d6",
+                "reference": "1aec9086aac13599d04b541e0c2d807dfdc480d6",
                 "shasum": ""
             },
             "require": {
                 "composer-plugin-api": "^2.0",
-                "php": "^7.2 || ^8.0",
-                "phpstan/phpstan": "^1.9.0 || ^2.0"
+                "php": "^7.4 || ^8.0",
+                "phpstan/phpstan": "^2.0"
             },
             "require-dev": {
                 "composer/composer": "^2.0",
                 "php-parallel-lint/php-parallel-lint": "^1.2.0",
-                "phpstan/phpstan-strict-rules": "^0.11 || ^0.12 || ^1.0"
+                "phpstan/phpstan-strict-rules": "^2.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -11213,9 +11212,9 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/extension-installer/issues",
-                "source": "https://github.com/phpstan/extension-installer/tree/1.4.3"
+                "source": "https://github.com/phpstan/extension-installer/tree/1.4.4"
             },
-            "time": "2024-09-04T20:21:43+00:00"
+            "time": "2026-12-03T16:55:02+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -11266,11 +11265,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.1.48",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/231397213efb7c0a066ee024b5c3c87f2d3adfa0",
-                "reference": "231397213efb7c0a066ee024b5c3c87f2d3adfa0",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -11292,6 +11291,17 @@
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Ondřej Mirtes"
+                },
+                {
+                    "name": "Markus Staab"
+                },
+                {
+                    "name": "Vincent Langlet"
+                }
             ],
             "description": "PHPStan - PHP Static Analysis Tool",
             "keywords": [
@@ -11315,8 +11325,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-04-15T20:24:19+00:00",
-            "published-time": "2026-04-15T20:24:32+00:00"
+            "time": "2026-12-21T22:18:31+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -14474,5 +14483,5 @@
         "php": "^8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
